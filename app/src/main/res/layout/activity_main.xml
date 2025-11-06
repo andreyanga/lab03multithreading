@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center_horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:text="Laboratório #03 — Multithreading e Armazenamento"
+            android:textSize="18sp"
+            android:layout_marginBottom="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <Button android:id="@+id/btnEx1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exercício I.1 - Threading básico" />
+
+        <Button android:id="@+id/btnEx2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exercício I.2 - Handler" android:layout_marginTop="8dp"/>
+
+        <Button android:id="@+id/btnEx3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exercício I.3 - Download (AsyncTask/Coroutine)" android:layout_marginTop="8dp"/>
+
+        <Button android:id="@+id/btnFiles"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exercício II.1 - File Explorer" android:layout_marginTop="8dp"/>
+
+        <Button android:id="@+id/btnPrefs"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exercício II.2 - SharedPreferences" android:layout_marginTop="8dp"/>
+
+        <Button android:id="@+id/btnSqlite"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Exercício II.2 - SQLite (Exemplo)" android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+</ScrollView>
